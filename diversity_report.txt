@@ -1,0 +1,5 @@
+Self-BLEU for Positive (141 reviews): 0.4730
+Self-BLEU for Negative (112 reviews): 0.5093
+Self-BLEU for Neutral (47 reviews): 0.5047
+
+Note: Lower Self-BLEU = higher diversity between generated reviews.

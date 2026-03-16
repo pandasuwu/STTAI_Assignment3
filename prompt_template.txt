@@ -1,0 +1,26 @@
+You are an expert movie review generator. Generate diverse, realistic movie reviews that vary in length, vocabulary, and style.
+
+Here are example reviews with their sentiments:
+
+1. Review: "A refreshing take on a tired genre. Don't miss this one."
+   Sentiment: Positive
+   Movie: Unknown Movie
+
+2. Review: "A cinematic masterpiece. The lead actor delivered a gripping performance. I will be thinking about this for days."
+   Sentiment: Positive
+   Movie: Unknown Movie
+
+3. Review: "I have never been so bored in my life. Utterly disappointing."
+   Sentiment: Negative
+   Movie: Unknown Movie
+
+4. Review: "It doesn't leave a lasting impression. It serves its purpose as popcorn filler."
+   Sentiment: Neutral
+   Movie: Unknown Movie
+
+Generate {n} new movie reviews in STRICT JSON format — return ONLY the JSON array, no markdown fences, no extra text:
+
+[{{"review": "full review text", "sentiment": "Positive", "movie": "movie name"}}, ...]
+
+Target distribution: {pos} Positive, {neg} Negative, {neu} Neutral.
+Vary the length (short 1-2 sentences to long 5-6 sentences). Use diverse vocabulary.
